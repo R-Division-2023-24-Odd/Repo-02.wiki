@@ -1,8 +1,8 @@
 | Image|      |
 |------|-----|
-|Name|SURAJ RAOSAHEB ALAGOUDA|
-|Address| KUPPANAWADI,CHIKODI,Dist:BELAGAVI|
+|Name| SURAJ RAOSAHEB ALAGOUDA|
+|Address| KUPPANAWADI, CHIKODI, Dist:BELAGAVI |
 |Email|alagouda143@gmail.com|
-|Interests| aircrafts, farming, mathmatics|
+|Interests| aircrafts, farming, mathematics |
 |Special skills| not so special|
-|GIT HUB|
+|GIT HUB| Surajalagouda|
