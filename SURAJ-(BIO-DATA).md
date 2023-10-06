@@ -4,5 +4,5 @@
 |Address| KUPPANAWADI, CHIKODI, Dist:BELAGAVI |
 |Email|alagouda143@gmail.com|
 |Interests| aircrafts, farming, mathematics |# 
-|Special skills| learning|
+|Special skills| learning |
 |GIT HUB| Surajalagouda|
