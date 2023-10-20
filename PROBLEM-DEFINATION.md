@@ -20,7 +20,7 @@ To make floor cleaning fast, efficient and easier, the client wishes to go for a
 9 | You prefer automatic or manually operated? | Automatic | ✔ |   |  
 10 | What wieght you prefer? | Light wieght | ✔ |   |  
 11 | Which quality mops you want? | Good | ✔ |   |  
-12 | On battery how many hours does it work? | 1 Hour |   |   | ✔
+12 | On battery how many hours does it work? | 30 minutes |   |   | ✔
 13 | Does it require any specific detergent? | Liquid or powder | ✔ |   |  
 14 | Does it contain any compartments for storing water? | Yes |   | ✔ |  
 15 | Does it contain any compartments for storing Detergent? | Yes |   | ✔ |  
