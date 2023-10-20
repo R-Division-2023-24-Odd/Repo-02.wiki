@@ -1,4 +1,4 @@
-|IMAGE|     ![](https://photos.app.goo.gl/hCi6X3E79N3fF6467)   |
+|IMAGE| ![](https://photos.app.goo.gl/Mnk9ePndjgkNCy3E6) |
 |---|---|
 |NAME|SPURTI S M K|
 |ADDRESS| VIDYAGIRI, DHARWAD|
