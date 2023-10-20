@@ -1,7 +1,12 @@
 # NEED STATEMENT:
 To make floor cleaning fast, efficient and easier, the client wishes to go for an automatic floor cleaning.
 
+
+
+
 ## 1.1 QUESTION AND ANSWERS:
+
+
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | What size of machine you want? | Small | ✔ |   |  
@@ -45,8 +50,23 @@ Sl. No. | Observation From Surveys | Requirements
 
 
 
+## 1.3 IDENTIFYING CLIENT'S OBJECTIVES:
 
 
+Sl no. | Objectives
+-- | --
+1 | Machine should be semi-automatic
+2 | Machine should be portable
+3 | Machine should be hygienic
+4 | Machine should be User-friendly
+
+
+
+
+
+## PROBLEM DEFINATION VERSION 1.1 :
+Design a floor cleaning machine, which is automatically operated and light weighed. The machine should contain specific compartments for detergents like liquid and powder and should consume less power. This should also have good quality of mops and also it should be portable.
+                                                                                                                                                                                                                                                                                                                                                               
 
 
 
