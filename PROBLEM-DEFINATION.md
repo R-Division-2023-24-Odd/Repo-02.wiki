@@ -29,8 +29,24 @@ To make floor cleaning fast, efficient and easier, the client wishes to go for a
 
 
 
+## 1.2 BASIC SURVEY AND REQUIREMENTS:
+
+
+Sl. No. | Observation From Surveys | Requirements
+-- | -- | --
+1 | Weight Of Machine | It should be easy to carry and transportable
+2 | Cost | Machine should be built with minimum budget
+3 | Materials to be used | Materials used to build, must be non-toxic   and light weight
+4 | Number of operations | It should be able to perform both dry and wet   cleaning
+5 | Operations | It should operate automatically
+6 | Quality of Mops | The quality of mops should be good
+7 | Smartphone operated | It should contain an in-built Bluetooth
 
 
 
 
-C
+
+
+
+
+
