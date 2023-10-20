@@ -25,22 +25,12 @@ To make floor cleaning fast, efficient and easier, the client wishes to go for a
 19 | Will it perform the funtion of dispensing of waste water? | Yes |   | ✔ |  
 20 | Will it perform the funtion of indicating battery level? | Yes |   | ✔ |  
 
-<!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
-## 1.2 PROBLEM DEFINATION:
---
-Version 1.1(objectives)                                                                                                                                                                                                                                                                                                                                                                      Design a floor cleaning machine, which is automatically operated and light weighed. The machine should contain specific compartments for detergents like liquid and powder and should consume less power. This should also have good quality of mops and also it should be portable.                                                                                                                                                                                                                                                                                                                                             Version 1.2 (Constraints + objectives)              Design a floor cleaning machine, which is automatically operated and light weighed. The machine should contain specific compartments for detergents like liquid and powder and should consume less power. This should also have good quality of mops and also it should be portable. It's cost should be less than 5,000 rupees. It’s water storing capacity should be 500ml.It has to work for 1 hour on battery backup.                                                                                                                                                                                                                                                                                                                                         Version 1.3 (objectives +functions + constrains)               Design a floor cleaning machine, which is operated automatically and light weighed. The machine should contain specific compartments for detergents like liquid and powder and consume less power. It should have good quality of mops and be portable.  It's cost should be less than 5,000 rupees and contain all the below functions. Its water storing capacity should be 500ml. It should work for 1 hour on battery backup. It should be functionable by its  in built Bluetooth system . It should also contain a process completion indicator.  It should perform both dry cleaning and wet cleaning. It should also perform the function of holding water and detergent, sprinkling of water and detergent, dispensing of waste water, rotating the mops and indicating less water and battery.
 
 
 
 
 
-<!--EndFragment-->
-</body>
-</html>
+
+
+
+C
