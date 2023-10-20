@@ -68,5 +68,18 @@ Sl no. | Objectives
 Design a floor cleaning machine, which is automatically operated and light weighed. The machine should contain specific compartments for detergents like liquid and powder and should consume less power. This should also have good quality of mops and also it should be portable.
                                                                                                                                                                                                                                                                                                                                                                
 
+## 1.4 IDENTIFYING CONSTRAINTS:
+
+
+Sl. No. | Constraints
+-- | --
+1 | The machine should work for 30 minutes continuously
+2 | The machine should store 500ml of soap water
+3 | The machine should cost less than 5000 rupees
+
+
+
+
+
 
 
