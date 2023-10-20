@@ -1,5 +1,5 @@
-|IMAGE| 123   |                                           |
-|------|---------|
+|IMAGE|     ![](https://photos.app.goo.gl/hCi6X3E79N3fF6467)   |
+|---|---|
 |NAME|SPURTI S M K|
 |ADDRESS| VIDYAGIRI, DHARWAD|
 |GITHUB ACCOUNT NAME|spurtismk|
