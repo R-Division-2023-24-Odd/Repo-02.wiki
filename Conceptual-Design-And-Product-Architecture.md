@@ -17,3 +17,10 @@
 |14|Storage of water.|
 |15|Indication of the water level.|
 
+## 2.2 Function Tree
+![](https://photos.app.goo.gl/oqPHWfaxY7jSqcg69)
+
+
+
+
+
