@@ -18,7 +18,9 @@
 |15|Indication of the water level.|
 
 ## 2.2 Function Tree
-![](https://photos.app.goo.gl/oqPHWfaxY7jSqcg69)
+
+![flow chart (4)](https://github.com/R-Division-2023-24-Odd/Repo-02/assets/146356558/d50dd36e-ae3e-4f97-80ab-993225c561a5)
+
 
 
 
