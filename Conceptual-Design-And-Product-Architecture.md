@@ -18,9 +18,17 @@
 |15|Indication of the water level.|
 
 ## 2.2 Function Tree
+![flow chart (3)](https://github.com/R-Division-2023-24-Odd/Repo-02/assets/146356558/6dbec81d-fc79-4ca5-bcd8-622ba6c04e66)
 
-![flow chart (4)](https://github.com/R-Division-2023-24-Odd/Repo-02/assets/146356558/d50dd36e-ae3e-4f97-80ab-993225c561a5)
+## 2.3 Function Clustering
+![flow chart (4)](https://github.com/R-Division-2023-24-Odd/Repo-02/assets/146356558/ecac9ad3-5c6e-46a2-aa05-d221c55535bc)
 
+## 2.4 Subsystems Identified
+1. Cleaning Unit                                                                                                                                                                   
+
+2. Storage Unit
+
+3. Indication Unit 
 
 
 
