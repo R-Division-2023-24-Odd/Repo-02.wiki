@@ -18,7 +18,7 @@
 |15|Indication of the water level.|
 
 ## 2.2 Function Tree
-![flow chart (3)](https://github.com/R-Division-2023-24-Odd/Repo-02/assets/146356558/6dbec81d-fc79-4ca5-bcd8-622ba6c04e66)
+|![flow chart (3)](https://github.com/R-Division-2023-24-Odd/Repo-02/assets/146356558/6dbec81d-fc79-4ca5-bcd8-622ba6c04e66)|
 
 ## 2.3 Function Clustering
 ![flow chart (4)](https://github.com/R-Division-2023-24-Odd/Repo-02/assets/146356558/ecac9ad3-5c6e-46a2-aa05-d221c55535bc)
@@ -30,6 +30,9 @@
 
 3. Indication Unit 
 
+## 2.5 Morphological Chart
+|![Sl](https://github.com/R-Division-2023-24-Odd/Repo-02/assets/146356558/84a42531-8660-40e8-9d98-9667d6683f34)|
+|-----|
 
 
 
