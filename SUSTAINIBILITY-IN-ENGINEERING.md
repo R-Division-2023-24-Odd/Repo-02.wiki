@@ -1,3 +1,5 @@
+
+![Screenshot 2024-01-15 203317](https://github.com/R-Division-2023-24-Odd/Repo-02/assets/147150700/2d93e361-385e-4bd1-af86-4bcf1744b92a)
 # CALCULATION OF THE EMBOIDED ENERGY OF FLOOR CLEANING BOT
 
 
