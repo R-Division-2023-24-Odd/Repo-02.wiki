@@ -1,10 +1,4 @@
 # CALCULATION OF THE EMBOIDED ENERGY OF FLOOR CLEANING BOT
-</style>
-<![endif]-->
-</head>
-
-<body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
-<!--StartFragment-->
 
 
 CONSUMABLES | SPECIFICATIONS   AS PER BOM | QUANTITY | TOTAL | UNIT EMBOIDED   ENERGY | TOTAL EMBOIDED   ENERGY
@@ -24,10 +18,3 @@ Acrylic sheet   (sensor holder) | 0.15 | 0.03 | 0.006 | 0.000027 | 0.0324 | 1 | 
   | TOTAL |   |   |   | 427.0676
 
 
-
-<p class=MsoNormal><span style='font-size:10.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
-
-<!--EndFragment-->
-</body>
-
-</html>
